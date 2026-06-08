@@ -1,0 +1,44 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="velosipediki.Glavnoe"
+        x:CompileBindings="False"
+        Title="Glavnoe">
+  <Grid ShowGridLines="False" ColumnDefinitions="*,*,*" RowDefinitions="40,*,*">
+      <TextBox Name="SearchBox" Watermark="search" KeyUp="SearchBox_KeyUp"></TextBox>
+
+      <ComboBox Grid.Column="1" PlaceholderText="sort" Name="SortBox" SelectionChanged="SortBox_SelectionChanged">
+        <ComboBoxItem>по возрастанию</ComboBoxItem>
+          <ComboBoxItem>по убыванию</ComboBoxItem>
+      </ComboBox>
+
+      <StackPanel Grid.Column="2" Orientation="Horizontal">
+          <Button Content="Добавить товар" Name="AddNewProd" Click="AddNewProd_Click"></Button>
+          <Button Content="Выйти" Name="exit" Click="exit_Click"></Button>
+      </StackPanel>
+
+      <ListBox Grid.Row="1" Grid.ColumnSpan="3" Grid.RowSpan="3" Name="ListProduct" SelectionChanged="ListProduct_SelectionChanged">
+          <ListBox.ItemTemplate>
+              <DataTemplate>
+                  <Grid ShowGridLines="True" ColumnDefinitions="*,*,5" RowDefinitions="*,*,*">
+                       <Image MaxHeight="200" Source="{Binding GetImage}"></Image>
+                      <StackPanel Grid.Column="1">
+                          
+                          
+
+                           <TextBlock TextWrapping="Wrap" Text="{Binding Name, StringFormat={}наименование: {0}}"></TextBlock>
+                          <TextBlock Text="{Binding Colvo, StringFormat={}колво: {0}}"></TextBlock>
+
+
+
+                          <Button Tag="{Binding Id}" Content="Удалить" Name="Remove" Click="Remove_Click"></Button>
+                      </StackPanel>
+                  </Grid>
+              </DataTemplate>
+          </ListBox.ItemTemplate>
+      </ListBox>
+
+  </Grid>
+</Window>

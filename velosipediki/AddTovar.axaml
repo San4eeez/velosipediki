@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="velosipediki.AddTovar"
+        x:CompileBindings="False"
+        Title="AddTovar">
+
+    <StackPanel Spacing="5">
+        
+        <TextBox IsVisible="False" Name="Id" Watermark="Id" Text="{Binding Id}"/>
+        <TextBox Name="Article" Watermark="Article" Text="{Binding Article}"/>
+        <TextBox Name="Name" Watermark="Name" Text="{Binding Name}"/>
+        <TextBox Name="EdIzmer" Watermark="EdIzmer" Text="{Binding EdIzmer}"/>
+        <TextBox Name="Cost" Watermark="Cost" Text="{Binding Cost}"/>
+        <TextBox Name="Seller" Watermark="Seller" Text="{Binding Seller}"/>
+        <TextBox Name="Creator" Watermark="Creator" Text="{Binding Creator}"/>
+        <TextBox Name="Category" Watermark="Category" Text="{Binding Category}"/>
+        <TextBox Name="Discount" Watermark="Discount" Text="{Binding Discount}"/>
+        <TextBox Name="Colvo" Watermark="Colvo" Text="{Binding Colvo}"/>
+        <TextBox Name="Description" Watermark="Description" Text="{Binding Description}"/>
+
+        <Button Name="Add" Content="Добавить новый товар" Click="Add_Click"></Button>
+        <Button Name="Save" Content="Сохранить изменения" Click="Save_Click"></Button>
+        <Button Name="Exit" Content="Exit" Click="Exit_Click"></Button>
+    </StackPanel>
+
+
+  
+</Window>

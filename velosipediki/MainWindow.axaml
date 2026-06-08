@@ -1,0 +1,18 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="velosipediki.MainWindow"
+        Title="velosipediki">
+    
+
+    <StackPanel MaxHeight="200" MaxWidth="200" Spacing="25">
+        <TextBox Watermark="login" Name="loginBox"/>
+        <TextBox Name="passwordBox" Watermark="password"/>
+        <TextBlock IsVisible="False" Foreground="Red" Name="durak">неверный логин или пароль!</TextBlock>
+        <Button Name="login" Content="Войти" Click="login_Click"/>
+        <Button Name="guest" Content="Гость" />
+    </StackPanel>
+
+</Window>
